@@ -42,10 +42,10 @@ cpu=enable              ; Show the CPU utilisation
 date=enable             ; Show the date and hour
 
 [Vim]
-MOUSE=disable		; Mouse on vim
+MOUSE=disable		        ; Mouse on vim
 INSERT_AT_START=disable ; Insert mode at start
 CLOSE_BRACKET=enable	; Close (, [, ', ", {
-SNIPPETS=enable		; Activate snippets with @
+SNIPPETS=enable		        ; Activate snippets with @
 ```
 
 ## Fields
