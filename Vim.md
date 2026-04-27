@@ -14,7 +14,7 @@ Epiconf use few plugins in vim:
 
 ## Shortcuts
 
-### Normal shortcuts
+### Normal Mode
 
 Here is the list of normal mode shortcuts:
 - `Ctrl+x` : Save and quit (with clang format)
