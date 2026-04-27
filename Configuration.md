@@ -20,6 +20,8 @@ The default configuration file is:
 MOD=Mod4                ; Keycaps for I3 (Mod4 = Win, Mod1 = Alt)
 EPICONF_ASCII=enable    ; Write EPICONF in the top of shell
 INACTIVITY_TIME=60      ; Time before auto i3lock (in second)
+START_AT_AFS=disable    ; New terminal are opened at ~/afs
+NVIM=enable             ; Alias vim to nvim
 
 [Wallpaper]
 WALLPAPER_TIME=300      ; Time before change wallpaper (in second)
@@ -30,6 +32,9 @@ GAMES=disable           ; Activate games commands (lunar, osu)
 [Music]
 MUSIC_LOADER=enable     ; Install Spotify and Deezer
 MUSIC=spotify           ; Main music app (spotify, deezer)
+
+[Polybar]
+POLYBAR_NAME=example    ; Choose polybar (example, float)
 
 ; You can choose which module go on left, right or center
 [Polybar_left]
@@ -42,10 +47,16 @@ cpu=enable              ; Show the CPU utilisation
 date=enable             ; Show the date and hour
 
 [Vim]
-MOUSE=disable		    ; Mouse on vim
+MOUSE=disable           ; Mouse on vim
 INSERT_AT_START=disable ; Insert mode at start
-CLOSE_BRACKET=enable	; Close (, [, ', ", {
-SNIPPETS=enable		    ; Activate snippets with @
+CLOSE_BRACKET=enable    ; Close (, [, ', ", {
+SNIPPETS=enable	        ; Activate snippets with @
+VSCODE=disable          ; Activate Ctrl + z and Ctrl + u
+
+[Keyboard]
+START_KB=us             ; Start layer keyboard
+CAPS_TO=caps            ; Remap capslock to another key
+
 ```
 
 ## Fields
@@ -56,6 +67,8 @@ Here is the details of each fields.
   - `MOD` : `$mod` key for i3. Can be `Mod4` for `Win` or `Mod1` for `Alt`
   - `EPICONF_ASCII` : On enable, `EPICONF` ascii art will be print on each shell
   - `INACTIVITY_TIME` : Time (in second) of inactivity time before auto-i3lock
+  - `START_AT_AFS` : Start in afs (shell) when enable
+  - `NVIM` : On enable, vim will be an alias for nvim
 - `Wallpaper`
   - `WALLPAPER_TIME` : Time (in second) before your wallpaper change
 - `Game`
@@ -63,11 +76,17 @@ Here is the details of each fields.
 - `Music`
   - `MUSIC_LOADER` : Install Spotify and Deezer on startup
   - `MUSIC` : The music player you use
+- `Polybar`
+  - `POLYBAR_NAME` : Change polybar style (do not work)
 - `Vim`
   - `MOUSE` : Enable mouse in vim
   - `INSERT_AT_START` : Start vim in insert mode
   - `CLOSE_BRACKET` : Enable auto-closing brackets and quotes
   - `SNIPPETS` : Enable epiconfs snippets for vim
+  - `VSCODE` : Activate `Ctrl+z` and `Ctrl+u`
+- `KEYBOARD`
+  - `START_KB` : The keyboard layout you want at start
+  - `CAPS_TO` : If you want remap caps (eg. `CAPS=escape`)
 
 Polybar configuration is different, you can have `Polybar_left` or `Polybar_right` and put inside modules:
 - `xworkspaces` : For workspaces
