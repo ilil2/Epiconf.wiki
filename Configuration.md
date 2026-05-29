@@ -35,6 +35,7 @@ MUSIC=spotify           ; Main music app (spotify, deezer)
 
 [Polybar]
 POLYBAR_NAME=example    ; Choose polybar (example, float)
+POLYBAR_BOTTOM=false    ; Put polybar at the bottom
 
 ; You can choose which module go on left, right or center
 [Polybar_left]
@@ -57,6 +58,12 @@ VSCODE=disable          ; Activate Ctrl + z and Ctrl + u
 START_KB=us             ; Start layer keyboard
 CAPS_TO=caps            ; Remap capslock to another key
 
+[Visual]
+INNER=7                 ; The gaps inner of windows
+FADING=true             ; The fading (true or false)
+INACTIVE_OPACITY=0.8    ; The opacity of inactive windows
+I3LOCK_OPACITY=10       ; The i3lock opacity (between 0-100)
+CORNER_RADIUS=10        ; Value of corner radius
 ```
 
 ## Fields
@@ -77,16 +84,28 @@ Here is the details of each fields.
   - `MUSIC_LOADER` : Install Spotify and Deezer on startup
   - `MUSIC` : The music player you use
 - `Polybar`
-  - `POLYBAR_NAME` : Change polybar style (do not work)
+  - `POLYBAR_NAME` : Change polybar style:
+    - `example` : The epiconf default bar
+    - `float` : A floating bar
+    - `dark` : A very dark bar
+    - `white` : White version of example bar
+    - `basic` : A very basic bar
+  - `POLYBAR_BOTTOM` : On `true` bar will be on bottom
 - `Vim`
   - `MOUSE` : Enable mouse in vim
   - `INSERT_AT_START` : Start vim in insert mode
   - `CLOSE_BRACKET` : Enable auto-closing brackets and quotes
   - `SNIPPETS` : Enable epiconfs snippets for vim
   - `VSCODE` : Activate `Ctrl+z` and `Ctrl+u`
-- `KEYBOARD`
+- `Keyboard`
   - `START_KB` : The keyboard layout you want at start
   - `CAPS_TO` : If you want remap caps (eg. `CAPS=escape`)
+- `Visual`
+  - `INNER` : The inner gaps between windows
+  - `FADING` : Activate fading transition
+  - `INACTIVE_OPACITY` : The opacity of inactive windows
+  - `I3LOCK_OPACITY` : The i3lock opacity (0-100)
+  - `CORNER_RADIUS` : The value of windows corner radius
 
 Polybar configuration is different, you can have `Polybar_left` or `Polybar_right` and put inside modules:
 - `xworkspaces` : For workspaces
