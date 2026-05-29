@@ -9,8 +9,6 @@ Here is the list of packages
 ### Priority packages
 
 - `rofi`
-- `rofi-power-menu`
-- `rip2`
 - `bat`
 - `neovim`
 
@@ -18,11 +16,9 @@ Here is the list of packages
 
 - `picom`
 - `polybar`
-- `cmatrix`
-- `blueman`
 - `mdcat`
+- `dunst`
 - `xprintidle`
-- `xnotify`
 - `autotiling`
 - `screen`
 
@@ -34,6 +30,8 @@ Here is the list of packages
 ### Fonts
 
 - `siji`
-- `noto-fonts`
-- `ttf-dejavu`
 - `jetbrains-mono`
+
+### Pip
+
+- `colour-valgrind`
