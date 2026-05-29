@@ -46,10 +46,12 @@ The Epiconf shell is bash with a custom configuration
 - `run-polybar` : Start new status bar
 - `spotify` : Start spotify
 - `deezer` : Start deezer
-- `rm` : Do a `rm -rf` (with `rip`)
-- `mr` : Redo a remove
 
 ### Troll
 
 - `rickroll` : Do a rickroll
 - `movie` : Start movie (ascii theater) and i3lock
+
+### Your aliases
+
+You can create your aliases in `~/bash/user.sh`
